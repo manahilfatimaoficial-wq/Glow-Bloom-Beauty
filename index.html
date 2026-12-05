@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Glow & Bloom — beauty, skincare and self-care essentials.">
+  <meta name="theme-color" content="#f8e8eb">
+  <title>Glow & Bloom | Beauty & Skincare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    ✨ Welcome to Glow & Bloom — Your beauty, your glow ✨
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#home">Glow <span>&</span> Bloom</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#flashcards">Beauty Hacks</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-button" id="cartButton">
+      🛍 Cart <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR DAILY DOSE OF SELF-LOVE</p>
+        <h1>Let Your Beauty <em>Bloom.</em></h1>
+        <p>Discover skincare essentials and little luxuries that make you feel beautiful, confident and radiant.</p>
+        <a class="primary-button" href="#shop">Explore the Collection</a>
+      </div>
+      <div class="hero-art" aria-label="Pink beauty illustration">
+        <div class="hero-circle">G&B</div>
+        <span class="hero-flower">✿</span>
+        <span class="hero-sparkle">✧</span>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div>♡ Carefully Selected Products</div>
+      <div>✧ Beauty & Self-Care</div>
+      <div>♡ Easy WhatsApp Ordering</div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">THE BEAUTY EDIT</p>
+        <h2>Shop Your Favorites</h2>
+        <p>Little things that make a big difference.</p>
+      </div>
+
+      <div class="shop-tools">
+        <input id="searchInput" type="search" placeholder="Search skincare products..." aria-label="Search products">
+        <select id="categoryFilter" aria-label="Filter products">
+          <option value="all">All Categories</option>
+          <option value="serum">Serums</option>
+          <option value="cleanser">Cleansers</option>
+          <option value="moisturizer">Moisturizers</option>
+          <option value="sunscreen">Sunscreen</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>No products found. Try another search.</p>
+    </section>
+
+    <section class="promo">
+      <div>
+        <p class="eyebrow">A LITTLE TREAT FOR YOU</p>
+        <h2>Enjoy 10% Off Your Order</h2>
+        <p>Use coupon code <strong>GLOW10</strong> at checkout.</p>
+      </div>
+      <button class="outline-button" id="copyCoupon">Copy Coupon</button>
+    </section>
+
+    <section class="section flashcard-section" id="flashcards">
+      <div class="section-heading">
+        <p class="eyebrow">LEARN • GLOW • REPEAT</p>
+        <h2>Your Beauty Knowledge Cards</h2>
+        <p>Tap a card to flip it and reveal the answer.</p>
+      </div>
+
+      <div class="flashcard-grid" id="flashcardGrid"></div>
+      <div class="flashcard-controls">
+        <button class="outline-button" id="shuffleCards">Shuffle Cards</button>
+        <button class="outline-button" id="resetCards">Reset Cards</button>
+      </div>
+    </section>
+
+    <section class="membership">
+      <p class="eyebrow">THE GLOW CLUB</p>
+      <h2>A Little More Love, A Little More Glow</h2>
+      <div class="membership-grid">
+        <article class="membership-card">
+          <h3>Glow Plus</h3>
+          <p class="member-price">Rs. 499 <small>/ month</small></p>
+          <p>Example membership benefits:</p>
+          <ul>
+            <li>Exclusive beauty tips</li>
+            <li>Member-only offers</li>
+            <li>Early sale announcements</li>
+          </ul>
+        </article>
+        <article class="membership-card featured">
+          <span class="popular-label">PREMIUM</span>
+          <h3>Glow Prime</h3>
+          <p class="member-price">Rs. 999 <small>/ month</small></p>
+          <p>Example premium benefits:</p>
+          <ul>
+            <li>All Glow Plus benefits</li>
+            <li>Special discount offers</li>
+            <li>Priority customer support</li>
+          </ul>
+        </article>
+      </div>
+      <p class="small-note">Membership prices and benefits are examples, not active paid subscriptions.</p>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">OUR LITTLE STORY</p>
+      <h2>Beauty Is a Feeling</h2>
+      <p>Glow & Bloom is a beauty and self-care destination created to make your everyday routine feel special. Explore, learn and find your own kind of glow.</p>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="section-heading">
+        <p class="eyebrow">KIND WORDS</p>
+        <h2>Customer Reviews</h2>
+        <p>Share your experience with Glow & Bloom.</p>
+      </div>
+      <div class="review-grid" id="reviewGrid">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>Customer reviews will appear here after submission.</p>
+          <strong>Sample review</strong>
+        </article>
+      </div>
+
+      <form id="reviewForm" class="review-form">
+        <h3>Write a Review</h3>
+        <input id="reviewName" maxlength="50" placeholder="Your name" required>
+        <select id="reviewRating" required>
+          <option value="5">5 stars</option>
+          <option value="4">4 stars</option>
+          <option value="3">3 stars</option>
+          <option value="2">2 stars</option>
+          <option value="1">1 star</option>
+        </select>
+        <textarea id="reviewText" maxlength="500" placeholder="Share your experience..." required></textarea>
+        <button class="primary-button" type="submit">Submit Review</button>
+      </form>
+      <p class="small-note">Reviews on this demo are saved only in this browser. Add a backend and moderation before publishing customer reviews.</p>
+    </section>
+
+    <section class="newsletter">
+      <h2>Stay in the Glow</h2>
+      <p>Get beauty tips, new arrivals and special offers.</p>
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+        <button class="primary-button" type="submit">Subscribe</button>
+      </form>
+      <p class="small-note" id="newsletterMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a class="logo footer-logo" href="#home">Glow <span>&</span> Bloom</a>
+    <p>Beauty • Confidence • Self-Love</p>
+    <div class="footer-links">
+      <a href="#shop">Shop</a>
+      <a href="#flashcards">Beauty Hacks</a>
+      <a href="#reviews">Reviews</a>
+      <a href="mailto:hello@example.com">Email Us</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> Glow & Bloom. All rights reserved.</p>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay" hidden>
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-header">
+        <h2 id="cartTitle">Your Shopping Bag</h2>
+        <button id="closeCart" class="close-button" aria-label="Close cart">×</button>
+      </div>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <p>Subtotal: <strong id="subtotal">Rs. 0</strong></p>
+        <label for="couponInput">Coupon code</label>
+        <div class="coupon-row">
+          <input id="couponInput" placeholder="Enter coupon">
+          <button id="applyCoupon" class="outline-button">Apply</button>
+        </div>
+        <p id="couponMessage" aria-live="polite"></p>
+        <p>Discount: <strong id="discount">Rs. 0</strong></p>
+        <p class="total">Total: <strong id="total">Rs. 0</strong></p>
+        <button id="checkoutButton" class="primary-button full-button">Order on WhatsApp</button>
+        <p class="small-note">Delivery charges, payment and final availability are confirmed by the store.</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
